@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Home page</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    #mynavbar a {
+        color: rgba(255, 255, 255, 0.888);
+        font-weight: bold;
+    }
+    #mynavbar{
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+    .bg-bb{
+      background-color: black;
+    }
+     
+  </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-sm navbar-dark bg-bb fixed-top" style="background-color: rgb(31, 31, 134);">
+      <div class="container-fluid text-center">       
+        <a class="navbar-brand" href="javascript:void(0)"><img src="./image/40cd4d76ce5455a454cc779a7d1d9b2a-removebg-preview.png" width="70px"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mynavbar">
+          <ul class="navbar-nav me-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="Home_Page.html">HOME</a>
+              </li>
+              <li class="nav-item">
+              <a class="nav-link" href="Product.html">PRODUCT</a>
+              </li>
+              <li class="nav-item">
+              <a class="nav-link" href="Contact.html">CONTACT</a>
+              </li>
+              <li class="nav-item">
+              <a class="nav-link" href="Card.html">CARD</a>
+            </li>
+          </ul>
+          <form class="d-flex">
+              <input class="form-control me-2" type="text" placeholder="Search">
+              <button class="btn btn-primary" type="button">Search</button>
+          </form>
+        </div>  
+              
+      </div>
+    </nav>
+    <br>
+    <div id="demo" class="carousel slide mt-5 " data-bs-ride="carousel">
+
+    <!-- Indicators/dots -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+    </div>
+    
+    <!-- The slideshow/carousel -->
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="./image/img2.jpg" alt="Los Angeles" class="d-block" style="width:100%">
+      </div>
+      <div class="carousel-item">
+        <img src="./image/photoslye.jpg" alt="Chicago" class="d-block" style="width:100%">
+      </div>
+      <div class="carousel-item">
+        <img src="./image/img1.jpg" alt="New York" class="d-block" style="width:100%">
+      </div>
+    </div>
+    
+    <!-- Left and right controls/icons -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+  <div class="container  mt-4 mb-5">
+  <div class="row g-4">
+
+    <!-- Card 1 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/54/bf/95/54bf95c2c5647a63e22456934c65bc71.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/ac/ac/03/acac03249279e0732af9ba2ad5f39332.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/b9/3a/fb/b93afbb114a1a8a7287398e9a3da095c.jpg"  class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/88/36/cf/8836cf5417be14449413c3da8727b013.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/1200x/bc/1c/fa/bc1cfa419b8bf6ff764a1ee22f7074c7.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/c0/e3/08/c0e3087ec3ad946d65bad1015da85d74.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/75/f6/01/75f6017be54cb4d26d1cfa44e4ffb65b.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/c3/33/79/c333795d61db79d6c8850fb82a9abd22.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/1200x/22/c8/48/22c848ba975492bc744026dc21ae27bd.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/63/2d/c4/632dc46a1736e17f23c44f4a74d68ec5.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/fb/92/e4/fb92e4f268aa81cc2e20ea137e434d9f.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/f0/e7/2d/f0e72dd506190d1d0688f3761b1bcec8.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+<footer class="py-5 bg-dark text-align-center">
+  <div class="container">
+    <div class="row text-white justify-content-between">
+
+      <!-- Column 1 -->
+      <div class="col-12 col-sm-6 col-md-3 mb-4">
+        <h5 class="fw-bold">Company</h5>
+        <p class="mb-1">About</p>
+        <p class="mb-1">Store</p>
+        <p class="mb-1">Blog</p>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="col-12 col-sm-6 col-md-3 mb-4">
+        <h5 class="fw-bold">Help</h5>
+        <p class="mb-1">FAQ</p>
+        <p class="mb-1">Support</p>
+        <p class="mb-1">Returns</p>
+      </div>
+
+      <!-- Column 3 -->
+      <div class="col-12 col-sm-6 col-md-3 mb-4">
+        <h5 class="fw-bold">Social Media</h5>
+        <p class="mb-1"><i class="fab fa-instagram me-2"></i>Instagram</p>
+        <p class="mb-1"><i class="fab fa-facebook me-2"></i>Facebook</p>
+        <p class="mb-1"><i class="fab fa-twitter me-2"></i>Twitter</p>
+      </div>
+
+      <!-- Column 4 -->
+      <div class="col-12 col-sm-6 col-md-3 mb-4">
+        <h5 class="fw-bold">Company</h5>
+        <p class="mb-1"><i class="fa-solid fa-envelope me-2"></i>Email : chhay99@gmail.com</p>
+        <p class="mb-1"><i class="fa-solid fa-phone me-2"></i>Phone : 0884461539</p>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+
+</body>
+</html>
+
+

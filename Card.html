@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    p{
+      font-weight: bold;
+    }
+    #mynavbar a {
+          color: rgba(255, 255, 255, 0.888);
+          font-size: 17px;
+          font-weight: bold;
+      }
+      .cart-title {
+          font-size: 35px;
+          font-weight: bold;
+      }
+      .product-img {
+          width: 100%;
+          max-width: 180px;
+          border-radius: 10px;
+      } 
+      .qty-btn {
+          width: 35px;
+          height: 35px;
+          border: none;
+          background-color: #f0f0f0;
+          font-size: 20px;
+          border-radius: 5px;
+      }
+      button:hover {
+        background-color:rgba(0, 0, 255, 0.511);
+        color: white;
+      }
+      .checkout-box {
+          background-color: #f7f7f7;
+          border-radius: 10px;
+      }
+      .total-text {
+          font-size: 20px;
+          font-weight: bold;
+      }
+      .bg-shopping{
+        background-color: rgba(0, 0, 0, 0.205);
+      }
+      .bg-bb1{
+        background-color: rgba(0, 0, 0, 0.252);
+      }
+      .fs-sizep{
+        font-size: 40px;
+      }
+      .text-dark p{
+        color: rgba(255, 0, 0, 0.759);
+        font-size: 30px;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+   
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-sm navbar-dark fixed-top mb-5" style="background-color: rgb(31, 31, 134);">
+    <div class="container-fluid text-center">       
+      <img src="./image/40cd4d76ce5455a454cc779a7d1d9b2a-removebg-preview.png" width="70px"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mynavbar">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link " href="Home_Page.html">HOME</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="Product.html">PRODUCT</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="Contact.html">CONTACT</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="Card.html">CARD</a>
+          </li>
+        </ul>
+        <form class="d-flex">
+            <input class="form-control me-2" type="text" placeholder="Search">
+            <button class="btn btn-primary" type="button">Search</button>
+        </form>
+      </div>          
+    </div>
+  </nav>
+  <!-- HEADER -->
+  <br><br><br>
+ 
+  <div class=" mt-5 bg-bb1 text-center p-4 ">
+    <p class="fs-sizep text-dark fw-bold">SHOPPING CART</p>
+  </div>
+  <!--new card-->
+  <div class="container col-12 col-md-6 mt-5 mb-5">
+  <div class="row">
+    <!-- Image Section -->
+    <div class="col-12 col-md-6 d-flex justify-content-start">
+      <img 
+        class="border border-dark rounded shadow-lg p-3 w-100"
+        src="https://i.pinimg.com/736x/54/bf/95/54bf95c2c5647a63e22456934c65bc71.jpg"
+      >
+    </div>
+
+    <!-- Product Info -->
+      <div class="col-12 col-md-6 ">
+
+        <h2 class="mb-5 mt-1" style="font-size: 50px; color: rgba(255, 0, 0, 0.725);">Nike Shoes</h2>
+
+        <div class="d-flex gap-4" style="font-size: 25px;">
+          <div>
+            <p>Price (Riel)</p>
+            <p>Price ($)</p>
+            <p>Quantity In</p>
+            <p>Number</p>
+          </div>
+
+          <div>
+            <p>: 41,00 Riel</p>
+            <p>: 10.25</p>
+            <p>: 52</p>
+            <p class="d-flex gap-1">
+              <button>-</button>
+              <button>2</button>
+              <button>+</button>
+            </p>
+          </div>
+        </div>
+
+        <a href="Contact.html">
+          <button class="w-75 mt-3 btn btn-primary">
+            Buy now
+          </button>
+        </a>
+
+      </div>
+    </div>
+  </div>
+
+  <div class=" container mb-4 d-flex align-items-center gap-3">
+    <h5 class="m-0" style="color: red; font-size: 25px;">Product Can Buy</h5>
+    <div class="flex-grow-1 mt-3" style="height: 4px; background:rgba(0, 0, 0, 0.152);"></div>
+  </div>
+  <div class="container  mt-4 mb-5">
+  <div class="row g-4">
+
+    <!-- Card 1 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/54/bf/95/54bf95c2c5647a63e22456934c65bc71.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/ac/ac/03/acac03249279e0732af9ba2ad5f39332.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/b9/3a/fb/b93afbb114a1a8a7287398e9a3da095c.jpg"  class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/88/36/cf/8836cf5417be14449413c3da8727b013.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/1200x/bc/1c/fa/bc1cfa419b8bf6ff764a1ee22f7074c7.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/c0/e3/08/c0e3087ec3ad946d65bad1015da85d74.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/75/f6/01/75f6017be54cb4d26d1cfa44e4ffb65b.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/c3/33/79/c333795d61db79d6c8850fb82a9abd22.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/1200x/22/c8/48/22c848ba975492bc744026dc21ae27bd.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/63/2d/c4/632dc46a1736e17f23c44f4a74d68ec5.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/fb/92/e4/fb92e4f268aa81cc2e20ea137e434d9f.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/f0/e7/2d/f0e72dd506190d1d0688f3761b1bcec8.jpg" class="card-img-top p-4">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h4 class="m-0">$23.50</h4>
+            <a href="Card.html" class="btn btn-primary">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+  <!-- FOOTER -->
+  <footer class="py-4 bg-dark text-white">
+    <div class="container">
+
+      <div class="row gy-4">
+
+        <div class="col-12 col-md-3">
+          <h5 class="fw-bold">Company</h5>
+          <p>About</p>
+          <p>Store</p>
+          <p>Blog</p>
+        </div>
+
+        <div class="col-12 col-md-3">
+          <h5 class="fw-bold">Help</h5>
+          <p>FAQ</p>
+          <p>Support</p>
+          <p>Returns</p>
+        </div>
+
+        <div class="col-12 col-md-3">
+          <h5 class="fw-bold">Social Media</h5>
+          <p>Instagram</p>
+          <p>Facebook</p>
+          <p>Twitter</p>
+        </div>
+
+        <div class="col-12 col-md-3">
+          <h5 class="fw-bold">Contact</h5>
+          <p>Email: chhay99@gmail.com</p>
+          <p>Phone: 0884461539</p>
+        </div>
+
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
